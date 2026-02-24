@@ -1,0 +1,17 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">clear
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<a href="{% url 'my_about' %}">about</a>
+<a href="{% url 'my_contact' %}">contact</a>
+<a href="{% url 'index' %}">index</a>
+    <h1>This is my home page</h1>
+    <img src="{% static 'images/adventure.jpeg' %}" alt="Adventure Image">
+</body>
+</html>
